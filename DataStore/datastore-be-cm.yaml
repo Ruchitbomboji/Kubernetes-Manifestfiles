@@ -3,5 +3,5 @@ kind: ConfigMap
 metadata:
   name: datastore-be-cm
 data:
-  mysqlHost: jdbc:mysql://database.copwkqqs6nyf.us-east-1.rds.amazonaws.com:3306/datastore
+  mysqlHost: jdbc:mysql://ruchit-db.ce7sess0ormb.us-east-1.rds.amazonaws.com:3306/datastore
   mysqlUname: admin
